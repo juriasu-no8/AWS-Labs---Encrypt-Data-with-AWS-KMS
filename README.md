@@ -21,7 +21,7 @@ Tools: AWS KMS, DynamoDB, IAM
 ---
 ![Image](http://learn.nextwork.org/amused_brown_quiet_lemon/uploads/aws-security-kms_w0x1y2z3)
 
----
+
 
 ## Introducing Today's Project!
 

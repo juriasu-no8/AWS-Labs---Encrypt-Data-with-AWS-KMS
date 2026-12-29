@@ -5,10 +5,20 @@
 **Project Link:** [View Project](http://learn.nextwork.org/projects/aws-security-kms)
 
 **Author:** Julius Jaramillo  
-**Email:** jhulz.727@gmail.com
+**Email:** juliusjaramillo08@gmail.com
 
 ---
+Executive Summary
 
+Giving someone access to a database often means they can read everything in it, including sensitive information they don't need. This training project used encryption in Amazon Web Services (AWS) to add a second layer of protection, so that database access alone isn't enough to read the data.
+
+I encrypted a cloud database with a key that I created and controlled, then tested it with a separate user account. That account had full database permissions but no permission to use the key, and it was denied when it tried to view the records. After I gave the account access to the key, it could read the same records.
+
+The test showed that controlling the key controls who can read the data, even when database permissions are too broad. For a live system, I would give each user only the database and key permissions they need, review that access regularly, and monitor how the key is used.
+
+Tools: AWS KMS, DynamoDB, IAM
+
+---
 ![Image](http://learn.nextwork.org/amused_brown_quiet_lemon/uploads/aws-security-kms_w0x1y2z3)
 
 ---

@@ -114,5 +114,15 @@ In practice, the two are often used together: encryption protects the data itsel
 ![Image](http://learn.nextwork.org/amused_brown_quiet_lemon/uploads/aws-security-kms_feffb2fb8)
 
 ---
+Conclusion
+
+This project showed me that access to a database and access to the data inside it can be controlled separately. The most useful evidence came from the failed test: an account with full database permissions still couldn't read the records until it was allowed to use the encryption key.
+
+It also showed me the limits of encryption. It doesn't replace good access management, because anyone with permission to use both the database and the key can still read the data. Key permissions therefore need the same care as any other sensitive access: grant only what is needed, review it regularly and remove it when it's no longer required.
+
+My next step would be to replace the test user's broad permissions with least-privilege policies, then use CloudTrail to monitor key activity and denied requests. This would combine prevention with detection, giving a security team both control over the data and a record of who tried to access it.
+
+
+---
 
 ---

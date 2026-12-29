@@ -18,7 +18,6 @@ The test showed that controlling the key controls who can read the data, even wh
 
 Tools: AWS KMS, DynamoDB, IAM
 
----
 ![Image](http://learn.nextwork.org/amused_brown_quiet_lemon/uploads/aws-security-kms_w0x1y2z3)
 
 

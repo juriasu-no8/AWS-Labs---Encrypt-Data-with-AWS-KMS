@@ -8,7 +8,7 @@
 **Email:** juliusjaramillo08@gmail.com
 
 ---
-Executive Summary
+# Executive Summary
 
 Giving someone access to a database often means they can read everything in it, including sensitive information they don't need. This training project used encryption in Amazon Web Services (AWS) to add a second layer of protection, so that database access alone isn't enough to read the data.
 
@@ -114,7 +114,7 @@ In practice, the two are often used together: encryption protects the data itsel
 ![Image](http://learn.nextwork.org/amused_brown_quiet_lemon/uploads/aws-security-kms_feffb2fb8)
 
 ---
-#Conclusion
+# Conclusion
 
 This project showed me that access to a database and access to the data inside it can be controlled separately. The most useful evidence came from the failed test: an account with full database permissions still couldn't read the records until it was allowed to use the encryption key.
 
